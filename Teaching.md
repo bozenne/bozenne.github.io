@@ -41,6 +41,7 @@ For KU department conference, I prepare a mini-workshop on estimands:
 
 ## Useful and "pedagogical" references
 - Adjustment for multiple comparisons: 3 groups [Goeman, 2022](https://doi.org/10.1080/00031305.2021.2002188), general case [Dmitrienko, 2013](https://doi.org/10.1002/sim.5990), 
+- Baseline as covariate or dependent variable: [Liu, 2009](https://doi.org/10.1002/sim.3639)
 - Causality: [Hernan, 2004](http://dx.doi.org/10.1136/jech.2002.006361), [Pearce 2020](https://doi.org/10.1093/ije/dyz229)
 - Collider bias: [Holmberg, 2022](https://doi.org/10.1001/jama.2022.1820)
 - Competing risks: [Andersen, 2012](https://doi.org/10.1093/ije/dyr213)

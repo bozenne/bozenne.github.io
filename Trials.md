@@ -285,7 +285,7 @@ contributions generally focus on:
 {:start="6"}
 6. **Descriptive statistics**: using the 'cleaned' dataset,
    descriptive statistics are generated to assess whether the planned
-   analysis is appropriate given the data taht were actually
+   analysis is appropriate given the data that were actually
    collected.
    - displaying patient trajectories often provides a useful overview of the data.
 ![](https://bozenne.github.io/img/TRIAL-patientTrajectories.png)

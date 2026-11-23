@@ -4159,20 +4159,40 @@ e <- estimate(m1, d)
 
 Estimate the correlation via /lava/:
 #+BEGIN_SRC R :exports both :results output :session *R* :cache no
-estimate(e, function(x){
-    c(var.meq = x["lv.meq~~lv.meq"],
-      var.peq = x["lv.peq~~lv.peq"],
-      cov = x["lv.peq~~lv.meq"],
-      cor = x["lv.peq~~lv.meq"]/sqrt(x["lv.peq~~lv.peq"]*x["lv.meq~~lv.meq"]))
+correlation(e)
+#+END_SRC
+
+#+RESULTS:
+#+begin_example
+Call: estimate.default(x = x, f = ff, coef = coef(x), IC = IC, vcov = V)
+────────────────────────────────────────────────────────────
+                          Estimate Std.Err    2.5%  97.5%  P-value
+lv.peq~lv.meq               0.6086         0.21244 0.8329 0.004783
+MEQ_timespace~MEQ_ine....   0.4530         0.08849 0.7105 0.016620
+────────────────────────────────────────────────────────────
+Null Hypothesis: 
+  [lv.peq~lv.meq] = 0
+  [MEQ_timespace~MEQ_ineffability] = 0 
+ 
+chisq = 13.523, df = 2, p-value = 0.001158
+#+end_example
+
+#+BEGIN_SRC R :exports both :results output :session *R* :cache no
+e.cor <- estimate(e, function(x){
+  c(var.meq = x["lv.meq~~lv.meq"],
+    var.peq = x["lv.peq~~lv.peq"],
+    cov = x["lv.peq~~lv.meq"],
+    cor = x["lv.peq~~lv.meq"]/sqrt(x["lv.peq~~lv.peq"]*x["lv.meq~~lv.meq"]))
 })
+e.cor
 #+END_SRC
 
 #+RESULTS:
 :                        Estimate Std.Err     2.5%  97.5%   P-value
-: var.meq.lv.meq~~lv.meq   2.4150  0.6270  1.18606 3.6439 0.0001174
-: var.peq.lv.peq~~lv.peq   0.1808  0.1133 -0.04126 0.4030 0.1105233
-: cov.lv.peq~~lv.meq       0.4022  0.1885  0.03268 0.7717 0.0329009
-: cor.lv.peq~~lv.meq       0.6086  0.1638  0.28748 0.9296 0.0002034
+: var.meq.lv.meq~~lv.meq   2.4150  0.6268  1.18650 3.6434 0.0001167
+: var.peq.lv.peq~~lv.peq   0.1808  0.1127 -0.04004 0.4017 0.1085716
+: cov.lv.peq~~lv.meq       0.4022  0.1881  0.03345 0.7709 0.0325335
+: cor.lv.peq~~lv.meq       0.6086  0.1639  0.28738 0.9297 0.0002042
 
 Estimate the correlation via =lvmCov2Cor=:
 #+BEGIN_SRC R :exports both :results output :session *R* :cache no
