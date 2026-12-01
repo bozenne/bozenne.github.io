@@ -334,4 +334,4 @@ team and the statistician.
 > Before making the 'real' recipe that may require expensive
 > ingredients or large quantities, the chef makes a test cake to
 > 'validate' the feasability of the recipe (e.g. cooking time) and
-> test the kitchen equipment (pan, oven, ...).
+> tests the kitchen equipment (pan, oven, ...).

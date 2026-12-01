@@ -9,8 +9,11 @@
 
 \bigskip
 
-\begin{minipage}{0.2\linewidth}
-\includegraphics[width=\linewidth]{photoId.png}
+\begin{minipage}{0.18\linewidth}
+\includegraphics[width=\linewidth]{../../img/photoId.png}
+\end{minipage}
+\begin{minipage}{0.02\linewidth}
+\hphantom{x}
 \end{minipage}
 \begin{minipage}{0.75\linewidth}
 \begin{tabular*}{7in}{ll@{ }l}
@@ -21,6 +24,7 @@
         Github&:& \url{https://github.com/bozenne/} \\
 \end{tabular*}
 \end{minipage}
+\vspace{-1cm}
 #+END_EXPORT
 
 \bigskip
@@ -60,27 +64,28 @@ longitudinal or time to event analyses.
 \end{tabular}
 #+END_EXPORT
 
-* Teaching                                           :ignore:
-#+LaTeX: \resheading{Teaching activity at the University of Copenhagen}
-
-#+BEGIN_EXPORT latex
-\begin{tabular}{l@{ }l}
-\href{https://absalon.ku.dk/courses/68009}{Survival analysis}&: Master students in statistics \\
-\href{https://absalon.ku.dk/courses/47665}{Statistical analysis of repeated measurements}&: Ph.d. students in medical sciences  \\
-\href{https://absalon.ku.dk/courses/58764}{Epidemiological methods in medical research}&: Ph.d. students in medical sciences \\
-\end{tabular}
-#+END_EXPORT
-
-
 * Grants                                                             :ignore:
 #+LaTeX: \resheading{Grants}
 #+BEGIN_EXPORT latex
 \begin{tabular}{l@{ }l}
 2017-2019: MARIE CURIE Individual Fellowships (200 000\euro, EU H2020-MSCA-IF-2016 746850) \\
 2017-2020: Lundbeck Fellowships (140 000\euro, R231-2016-3236) \\
-2025-2026: Savværksejer Jeppe Juhl og hustru Ovita Juhls Mindelegat (500 000 DKK) \\
+2025-2026: Savværksejer Jeppe Juhl og hustru Ovita Juhls Mindelegat (70 000 \euro) \\
+2027-2031: Horizon Europe Framework Programme HLTH-2026-01 (320 000\euro, GREEN-CARE) \\
 \end{tabular}
 #+END_EXPORT
+
+* Teaching                                           :ignore:
+#+LaTeX: \resheading{Teaching activity at the University of Copenhagen}
+
+#+BEGIN_EXPORT latex
+\begin{tabular}{l@{ }l}
+\href{https://absalon.ku.dk/courses/68009}{Survival analysis}&: Master \& Phd students in statistics \\
+\href{https://absalon.ku.dk/courses/47665}{Statistical analysis of repeated measurements}&: Ph.d. students in medical sciences  \\
+\href{https://absalon.ku.dk/courses/58764}{Epidemiological methods in medical research}&: Ph.d. students in medical sciences \\
+\end{tabular}
+#+END_EXPORT
+
 * Publications                                                       :ignore:                          
 
 \vspace{-0.25cm}
@@ -88,7 +93,6 @@ longitudinal or time to event analyses.
 #+LaTeX: \resheading{Selected publications  \hfill \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{link google scholar}}
 #+BEGIN_EXPORT latex
 \begin{itemize}
-    \item \bibentry{dorfel2026prediction}
     \item \bibentry{ozenne2025sensitivity}
     \item \bibentry{baayen2025design}
     \item \bibentry{fisher2025discordance}
@@ -98,6 +102,14 @@ longitudinal or time to event analyses.
 
 \vspace{-0.5cm}
 
+* Clinical trials                                                    :ignore:
+#+LaTeX: \resheading{Methodological guidance for clinical trials}
+
+I have been involved in the planning, monitoring, and analysis in a
+number of Randomized Controlled Trials (RCTs). See
+https://bozenne.github.io/Trials/ for examples of trials and
+Statistical Analysis Plans where I am the primary statistician.
+
 * Software development                 :ignore:
 #+LaTeX: \resheading{Selected software \hfill (packages for the \href{https://www.r-project.org/}{R software})}
 
@@ -105,11 +117,6 @@ longitudinal or time to event analyses.
   covariance structure. Inference in small sample, test linear and
   non-linear combinations of parameters, pooling across models,
   multiple comparisons adjustment. Available on [[https://cran.r-project.org/web/packages/LMMstar/index.html][CRAN]] and on [[https://github.com/bozenne/LMMstar][Github]].
-
-- *riskRegression* (contributor): computation of absolute risks and
-  average treatment effects. Methodology described in
-  citep:ozenne2017riskregression and
-  citep:ozenne2020estimation. Available on [[https://cran.r-project.org/web/packages/riskRegression/index.html][CRAN]] and on [[https://github.com/tagteam/riskRegression][Github]].
 
 - *BuyseTest* (author and maintainer): implementation of generalized
   pairwise comparisons, including recent developments to handle
