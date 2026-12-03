@@ -4,7 +4,7 @@
 # header
 #+BEGIN_EXPORT latex
 \begin{tabular*}{7in}{l@{\extracolsep{\fill}}r}
-	\textbf{\Large Brice Ozenne} & \textbf{\today} \\
+	\textbf{\Large Brice Ozenne - Short CV} & \textbf{\today} \\
 \end{tabular*}
 
 \bigskip
@@ -19,7 +19,7 @@
 \begin{tabular*}{7in}{ll@{ }l}
 	Nationality&:& french  \\
 	Age&:& 36  \\
-	Professional email&:& \url{broz@sund.ku.dk} \\ 
+	Personal Evmail&:& \url{brice.mh.ozenne@gmail.com} \\ 
         Personal Website&:& \url{https://bozenne.github.io/} \\
         Github&:& \url{https://github.com/bozenne/} \\
 \end{tabular*}
@@ -40,6 +40,7 @@
 	& Copenhagen University Hospital, Rigshospitalet, Copenhagen, Denmark \\ [2mm]
 \end{tabular}
 #+END_EXPORT
+#+LaTeX: \begin{justify}
 where I do research in biostatistics along with a consulting and
 teaching activity in statistics. My research identifies methodological
 needs in medical studies, builds solutions based on mathematical and
@@ -49,6 +50,7 @@ multivariate models* (mixed models, latent variable models,
 generalized pairwise comparisons), particularly in neuroscience and
 clinical trials, and handling of *censored, missing, or truncated data* in
 longitudinal or time to event analyses.
+#+LaTeX: \end{justify}
 
 * Education                                                          :ignore:
 #+LaTeX: \resheading{Education and research carrier}
@@ -90,7 +92,8 @@ longitudinal or time to event analyses.
 
 \vspace{-0.25cm}
 
-#+LaTeX: \resheading{Selected publications  \hfill \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{link google scholar}}
+#+LaTeX: \resheading{Publications}
+100+ on \href{https://pubmed.ncbi.nlm.nih.gov/?term=brice+ozenne}{pubmed}, 82 on \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{google scholar}. Some recently published:
 #+BEGIN_EXPORT latex
 \begin{itemize}
     \item \bibentry{ozenne2025sensitivity}
@@ -145,7 +148,7 @@ Statistical Analysis Plans where I am the primary statistician.
 
 #+LaTeX_HEADER: \pagestyle{empty} % no page numbering
 #+LATEX_HEADER: \usepackage[french]{babel}
-
+#+LATEX_HEADER: \usepackage{ragged2e}
 ** Notations
 #+LaTeX_HEADER: \newcommand{\Cpp}{C\nolinebreak\hspace{-.05em}\raisebox{.4ex}{\tiny\bf +}\nolinebreak\hspace{-.10em}\raisebox{.4ex}{\tiny\bf +}}
 #+LaTeX_HEADER: \usepackage{eurosym} % euro symbol
