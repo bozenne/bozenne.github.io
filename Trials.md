@@ -18,13 +18,13 @@ acronyms (e.g. TRAUMOX), the EU clinical trial / EudraCT number
 (e.g. 2021-000556-19), the clinicalTrial.gov / NCT number, and a short
 description of my involvement:
 
-## Phase I
+### Phase I
 - PsiloZonic
   ([2024-515961-33-00](https://euclinicaltrials.eu/ctis-public/view/2024-515961-33-00),
   [NCT03289949](https://clinicaltrials.gov/study/NCT03289949)):
   co-authored the SAP (done but not public yet).
 
-## Phase II
+### Phase II
 
 - MAMA
   ([2020-001592-33](https://euclinicaltrials.eu/ctis-public/view/2024-518028-63-00),
@@ -46,7 +46,7 @@ description of my involvement:
   ([2026-526685-25-00](https://euclinicaltrials.eu/ctis-public/view/2026-526685-25-00)):
   advise on the protocol.
 
-## Phase IV
+### Phase IV
 
 - [TRAUMOX2](https://doi.org/10.1136/bmjopen-2022-064047)
    ([2021-000556-19](https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000556-19/results), [NCT05146700](https://clinicaltrials.gov/study/NCT05146700)): member of the
@@ -79,21 +79,12 @@ description of my involvement:
   over the follow-up resemble the placebo arm. This should help
   preserve the blinding of the medical staff.
 
-## Intervention not involving a pharmaceutical drug
+### Intervention not involving a pharmaceutical drug
 - [CUTDM](https://doi.org/10.1136/bmjopen-2024-084686)
   ([NCT05330247](https://clinicaltrials.gov/study/NCT05330247)):
   co-authored the
   [SAP](https://cdn.clinicaltrials.gov/large-docs/47/NCT05330247/SAP_000.pdf)
   and provided guidance on the statistical analysis & reporting.
-
-  
-
-
-
-
-
-You can find there examples of protocol, protocol papers, SAP, and
-published articles.
 
 # A bio-statistician perspective on RCTs
 
