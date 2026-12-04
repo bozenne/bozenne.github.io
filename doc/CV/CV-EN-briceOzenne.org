@@ -4,7 +4,7 @@
 # header
 #+BEGIN_EXPORT latex
 \begin{tabular*}{7in}{l@{\extracolsep{\fill}}r}
-	\textbf{\Large Brice Ozenne} & \textbf{\today} \\
+	\textbf{\Large Brice Ozenne - CV} & \textbf{\today} \\
 \end{tabular*}
 
 \bigskip
@@ -19,7 +19,7 @@
 \begin{tabular*}{7in}{ll@{ }l}
 	Nationality&:& french  \\
 	Age&:& 36  \\
-	Professional email&:& \url{broz@sund.ku.dk} \\ 
+	Personal Email&:& \url{brice.mh.ozenne@gmail.com} \\ 
         Personal Website&:& \url{https://bozenne.github.io/} \\
         Github&:& \url{https://github.com/bozenne/} \\
 \end{tabular*}
@@ -379,6 +379,7 @@ Organisation of a workshop:
 
 #+LaTeX_HEADER: \pagestyle{empty} % no page numbering
 #+LATEX_HEADER: \usepackage[french]{babel}
+#+LATEX_HEADER: \usepackage{ragged2e}
 
 ** Notations
 #+LaTeX_HEADER: \newcommand{\Cpp}{C\nolinebreak\hspace{-.05em}\raisebox{.4ex}{\tiny\bf +}\nolinebreak\hspace{-.10em}\raisebox{.4ex}{\tiny\bf +}}
