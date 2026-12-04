@@ -18,6 +18,36 @@ acronyms (e.g. TRAUMOX), the EU clinical trial / EudraCT number
 (e.g. 2021-000556-19), the clinicalTrial.gov / NCT number, and a short
 description of my involvement:
 
+## Phase I
+- PsiloZonic
+  ([2024-515961-33-00](https://euclinicaltrials.eu/ctis-public/view/2024-515961-33-00),
+  [NCT03289949](https://clinicaltrials.gov/study/NCT03289949)):
+  co-authored the SAP (done but not public yet).
+
+## Phase II
+
+- MAMA
+  ([2020-001592-33](https://euclinicaltrials.eu/ctis-public/view/2024-518028-63-00),
+  [NCT04685148](https://clinicaltrials.gov/study/NCT04685148)):
+  co-authored the [protocol
+  paper](https://doi.org/10.1136/bmjopen-2021-052922) and the
+  [SAP](https://bozenne.github.io/doc/SAP/MAMA - StatisticalAnalysisPlan_v2.0_16-Dec2025-signed.pdf). Performed data review as well as primary & secondary analyses, see
+  [Github](https://github.com/bozenne/MAMAtrial/) for the
+  corresponding R code (survival analysis, linear mixed model as an
+  imputation model for a binary event: below/above clinical
+  threshold).
+
+- [PSISET](https://psy.ku.dk/noesis/forskning-og-formidling/forskningsprojekter/)
+  ([2025-522961-31-01](https://euclinicaltrials.eu/ctis-public/view/2025-522961-31-01)):
+  helped update the protocol in response to feedback from the Danish
+  Medicines Agency and the Ethics Committee.
+
+- RECAP-D
+  ([2026-526685-25-00](https://euclinicaltrials.eu/ctis-public/view/2026-526685-25-00)):
+  advise on the protocol.
+
+## Phase IV
+
 - [TRAUMOX2](https://doi.org/10.1136/bmjopen-2022-064047)
    ([2021-000556-19](https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000556-19/results), [NCT05146700](https://clinicaltrials.gov/study/NCT05146700)): member of the
    [DMSC](https://www.traumox2.org/wp-content/uploads/2022/11/Charter-for-the-DMSC-v1.1-24-08-2022.pdf)
@@ -36,45 +66,31 @@ description of my involvement:
   imputing the placebo trajectory (jump to reference) or leveraging
   data from participants who discontinued treatment but returned for
   the final follow-up.
-  
-- [CUTDM](https://doi.org/10.1136/bmjopen-2024-084686)
-  ([NCT05330247](https://clinicaltrials.gov/study/NCT05330247)):
-  co-authored the
-  [SAP](https://cdn.clinicaltrials.gov/large-docs/47/NCT05330247/SAP_000.pdf)
-  and provided guidance on the statistical analysis & reporting.
 
-- MAMA
-  ([2020-001592-33](https://euclinicaltrials.eu/ctis-public/view/2024-518028-63-00),
-  [NCT04685148](https://clinicaltrials.gov/study/NCT04685148)):
-  co-authored the [protocol
-  paper](https://doi.org/10.1136/bmjopen-2021-052922) and the
-  SAP. Performed data review as well as primary & secondary analyses, see
-  [Github](https://github.com/bozenne/MAMAtrial/) for the
-  corresponding R code (survival analysis, linear mixed model as an
-  imputation model for a binary event: below/above clinical
-  threshold).
-  
 - UNPRESCRIB
   ([2026-526314-90-00](https://euclinicaltrials.eu/ctis-public/view/2026-526314-90-00)):
-  co-authored the protocol and SAP (set "Trial Documents" tab in the previous
-  link),
-  including strategies to cope with intercurrent events. Developed an
+  co-authored the protocol (set "Trial Documents" tab in the previous
+  link) and [SAP](https://bozenne.github.io/doc/SAP/UNPRESCRIB-D_
+  Statistical Analysis Plan v1.pdf) , including strategies to cope
+  with intercurrent events. Developed an
   [algorithm](https://github.com/LarsenSV/CycleAlgo) generating the
   treatment allocation sequence (on/off pill) in the active arm such
   that the distribution of perimenstrual days and number of menses
   over the follow-up resemble the placebo arm. This should help
   preserve the blinding of the medical staff.
 
-- PsiloZonic
-  ([2024-515961-33-00](https://euclinicaltrials.eu/ctis-public/view/2024-515961-33-00),
-  [NCT03289949](https://clinicaltrials.gov/study/NCT03289949)):
-  co-authored the SAP (in progress).
+## Intervention not involving a pharmaceutical drug
+- [CUTDM](https://doi.org/10.1136/bmjopen-2024-084686)
+  ([NCT05330247](https://clinicaltrials.gov/study/NCT05330247)):
+  co-authored the
+  [SAP](https://cdn.clinicaltrials.gov/large-docs/47/NCT05330247/SAP_000.pdf)
+  and provided guidance on the statistical analysis & reporting.
 
-- [PSISET](https://psy.ku.dk/noesis/forskning-og-formidling/forskningsprojekter/):
-  helped update the protocol in response to feedback from the Danish
-  Medicines Agency and the Ethics Committee.
+  
 
-- RECAP-D: advise on the protocol.
+
+
+
 
 You can find there examples of protocol, protocol papers, SAP, and
 published articles.
