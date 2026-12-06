@@ -1,4 +1,4 @@
-% Created 2026-12-03 Thu 12:11
+% Created 2026-12-06 Sun 09:56
 % Intended LaTeX compiler: pdflatex
 \documentclass[12pt]{article}
 
@@ -59,6 +59,7 @@ lineskip = 0pt} % specifies additional space between lines in listings
 \usepackage{natbib}
 \pagestyle{empty} % no page numbering
 \usepackage[french, english]{babel}
+\usepackage{ragged2e}
 \newcommand{\Cpp}{C\nolinebreak\hspace{-.05em}\raisebox{.4ex}{\tiny\bf +}\nolinebreak\hspace{-.10em}\raisebox{.4ex}{\tiny\bf +}}
 \usepackage{eurosym} % euro symbol
 \usepackage{titlesec}
@@ -175,17 +176,20 @@ and (1.75,0.4) .. cycle;
 
 \bigskip
 
-\resheading{Current position}
-\begin{tabular}{l@{ }l}
-	October 2023- Now:& \textbf{Associate professor in biostatistics} with a shared position between \\ [2mm]
-	& - a research unit in biostatistics \\
-	& \href{https://biostat.ku.dk/staff_/?pure=en/persons/540231}{Section of Biostatistics}, University of Copenhagen (KU) \\
-	& \O{}ster Farimagsgade 5, 1014 Copenhagen, Denmark \\ [2mm]
-	& - a research unit in neuroscience \\
-	& \href{https://nru.dk/index.php/staff-list/post-docs/110-brice-ozenne}{Neurobiology Research Unit} (NRU) \\
-	& Copenhagen University Hospital, Rigshospitalet \\
-	& Building 6931, Blegdamsvej 9, DK-2100 Copenhagen, Denmark \\ [2mm]
-\end{tabular}
+\resheading{Poste actuel}
+Since october 2023: \textbf{Associate professor in biostatistics} with a shared position between
+\begin{itemize}
+\item a research unit in biostatistics
+\href{https://publichealth.ku.dk/about-the-department/biostat/}{Section
+  of Biostatistics} \hfill (UCPH) \newline University of Copenhagen,
+Copenhagen, Denmark.
+\item a research unit in neuroscience
+\href{https://nru.dk}{Neurobiology
+  Research Unit} \hfill (NRU) \newline Copenhagen University
+Hospital, Rigshospitalet, Copenhagen, Denmark.
+\end{itemize}
+
+
 where I do research in biostatistics along with a consulting and
 teaching activity in statistics. My methodological work is organized
 around three topics:
@@ -222,33 +226,17 @@ p-values, confidence intervals, and median unbiased
 estimates.
 \end{itemize}
 
-\resheading{Skills}
+\clearpage
 
-\section*{\emph{Language}}
-\label{sec:org141c805}
-French (native language), english (fluent), danish (intermediate),
-basics in italian.
-
-\section*{\emph{Software}}
-\label{sec:org414ebdd}
-Proficient in \Rlogo{}, \LaTeX{} and \href{https://orgmode.org/}{orgmode}. \\ 
-Basic knowledge but common use of \Cpp{}, lisp (for \href{https://www.gnu.org/software/emacs/}{GNU Emacs}) and
-git/github (via \href{https://magit.vc/}{magit}).
 \resheading{Education and research carrier}
 \begin{tabular}{l@{ }l}
-2022 - 2023 : & Course in teaching and learning in higher education (Universitetspædagogikum) \\
-2020 - 2023 : & Assistant professor in biostatistics with a shared positive between: \\
-              & \emph{University of Copenhagen}: researcher and teacher at the Graduate School \\
-              & of Health and Medical Sciences \\ 
-              & \emph{Copenhagen University Hospital}: consultant \\
-              & Development of a 'user-friendly' mixed model package (\texttt{LMMstar} package), \\
-              & a package for designing and analyzing groups sequential trials (\texttt{DelayedGSD} package), \\
-              & and extension of the \texttt{BuyseTest} package (H-decomposition, restriction time) \\ [3mm]
-2020 - 2015 : & Post-doc in biostatistics with a shared positive between: \\
-              & \emph{University of Copenhagen}: researcher and teacher at the Graduate School \\
-              & of Health and Medical Sciences \\ 
-              & \emph{Copenhagen University Hospital}: consultant and leader of the data analysis work package \\ 
-              & of the \href{https://np.nru.dk/}{Neuropharm} project  \\ 
+2022 - 2023 : & Course in teaching and learning in higher education \\
+2020 - 2023 : & Assistant professor in biostatistics with a shared positive between UCPH and NRU \\
+              & Development of the \texttt{LMMstar} package for mixed models for clinical trials, \\
+              & the \texttt{DelayedGSD} package for the design and analysis of groups sequential trials, \\
+              & and extension of the \texttt{BuyseTest} package for multicriteria analyses \\ [3mm]
+2020 - 2015 : & Post-doc in biostatistics with a shared positive between UCPH and NRU \\
+              & Consultant and leader of the data analysis work package \href{https://np.nru.dk/}{Neuropharm} project  \\ 
               & Development of small sample corrections and multiple testing adjustment for LVM \\
               & and robust estimators of treatment effect for registry data analysis \\
               & (respective R packages: \texttt{lavaSearch2} and \texttt{riskRegression}) \\ [3mm]
@@ -256,10 +244,31 @@ git/github (via \href{https://magit.vc/}{magit}).
               & Thesis Title: \href{https://tel.archives-ouvertes.fr/tel-01233049/document}{Statistical modelling for the prognosis of stroke patients.} \\ 
               & Advisor: Pr. Delphine Maucort-Boulch and Pr. Norbert Nighoghossian \\
               & Start of the \texttt{BuyseTest} package emulating a SAS macro. \\ [3mm]
-2011 - 2012 : & Master’s degree in biostatistics (\href{https://clarolineconnect.univ-lyon1.fr/icap_website/299/5381}{M2 B3S}), University Lyon 1, Lyon, France. \\ 
+2011 - 2012 : & Master’s degree in biostatistics (M2 B3S), University Lyon 1, Lyon, France. \\ 
               & Carried out in double degree with the École Centrale de Lyon. \\ [3mm]
 2009 - 2012 : & Engineering diploma from the École Centrale de Lyon, Lyon, France. \\
               & Erasmus at Politecnico di Milano (2nd semester 2011). \\
+\end{tabular}
+
+
+\resheading{Skills}
+
+\section*{\emph{Language}}
+\label{sec:org1545aac}
+French (native language), english (fluent), danish (intermediate),
+basics in italian.
+
+\section*{\emph{Software}}
+\label{sec:org4c61d90}
+Proficient in \Rlogo{}, \LaTeX{} and \href{https://orgmode.org/}{orgmode}. \\ 
+Basic knowledge but common use of \Cpp{}, lisp (for \href{https://www.gnu.org/software/emacs/}{GNU Emacs}) and
+git/github (via \href{https://magit.vc/}{magit}).
+\resheading{Grants}
+\begin{tabular}{l@{ }l}
+2017-2019: MARIE CURIE Individual Fellowships (200 000\euro, EU H2020-MSCA-IF-2016 746850) \\
+2017-2020: Lundbeck Fellowships (140 000\euro, R231-2016-3236) \\
+2025-2026: Savværksejer Jeppe Juhl og hustru Ovita Juhls Mindelegat (70 000 \euro) \\
+2027-2031: Horizon Europe Framework Programme HLTH-2026-01 (320 000\euro, GREEN-CARE) \\
 \end{tabular}
 
 \clearpage
@@ -271,24 +280,24 @@ Current teaching activity for Master/Phd students in statistics:
 \smallskip
 
 \begin{tabular}{l@{ }l}
-2023 - 2026 : & \href{https://absalo1n.ku.dk/courses/68009}{Survival analysis} (Master level, course director Frank Eriksson). \\
+2023 - 2026 : & Survival analysis (\href{https://efteruddannelse.kurser.ku.dk/course/2026-2027/NMAK16019U}{Master level}, course director Frank Eriksson). \\
               & 6 lectures of 4 hours and 6 practicals of 1 or 2 hours\\
-2026 : & \href{https://absalon.ku.dk/courses/94497}{Survival analysis} (Phd level, course director Thomas Scheike). \\
-              & 1.5 day mixing lectures and practicals \\
+2026 : & Survival analysis (Phd level, course director Thomas Scheike). \\
+Epidemiological methods in medical research & 1.5 day mixing lectures and practicals \\
 \end{tabular}
 
-\smallskip
+\bigskip
 
 and Phd students in medical sciences:
 
-\smallskip
+\bigskip
 
 \begin{tabular}{l@{ }l}
 2015 - 2026 : & \href{https://absalon.ku.dk/courses/47665}{Statistical analysis of repeated measurements} (course director Julie Forman). \\
               & 3 lectures of 3 hours and 6 practicals of 3 hours\\
               & Development of a dedicated \Rlogo package for the course (\href{https://cran.r-project.org/web/packages/LMMstar/index.html}{LMMstar}) \\
-2021 - 2026 : & \href{https://absalon.ku.dk/courses/58764}{Epidemiological methods in medical research} as course director. \\
-              & 3.5 lectures of 3 hours, 7 practical of 3 hours, 1/2 day student presentations \\
+2021 - 2026 : & Epidemiological methods in medical research as course director. \\
+              & 4 lectures of 3 hours, 7 practical of 3 hours, 1/2 day student presentations \\
 \end{tabular}
 
 \smallskip
@@ -296,8 +305,9 @@ and Phd students in medical sciences:
 See my \href{https://bozenne.github.io/doc/CV/TP-EN-briceOzenne.pdf}{teaching portofilio} (from 2023) for examples of pedagogical development projects, training, and approach.
 
 \bigskip
+\bigskip
 
-Supervision of students: 
+Students recently supervised: 
 
 \medskip
 
@@ -306,16 +316,13 @@ Supervision of students:
 \multicolumn{3}{l}{Modelling the subjective temporal experience in healthy humans after psilocybin intake.} \\ [3mm]
 2025 &:& Rasmus Emil Stampe Skousen (Master in Statistics)\\
 \multicolumn{3}{l}{Interval Censoring in the Irreversible Markov Illness–Death Model.} \\ [3mm]
-2023 &:& Tanne Ebert Jørgensen and Johanne Triantafyllou Lorenzen (Master in epidemiology)\\
-\multicolumn{3}{l}{Childcare and symptoms of ADHD in the Danish population.} \\ [3mm]
-2021 &:& Ramlah Sara Rehman (Bachelor in data science)\\
-\multicolumn{3}{l}{An Analysis of Clustering Algorithms: Clustering Trajectories of the Cortisol Concentration.} \\ [3mm]
-2019 &:& Alice Brouquet-Laglaire (Master 2 in biostatistics)\\
-\multicolumn{3}{l}{Comparison of inference methods for generalized pairwise comparisons.} \\ [3mm]
-2014 &:& Ceren Tozlu (Master 2 in biostatistics)\\
-\multicolumn{3}{l}{Comparison of classification methods for tissue outcome after ischemic stroke \citep{tozlu2019comparison}.} \\ [3mm]
+2024-2027 &:& Caroline Long (Ph.D. in Biostatistics)\\
+\multicolumn{3}{l}{Mediation analysis for medical imaging data} \\ [3mm]
+2023-2026 &:& Ruben Dörfel (Ph.D. in biomedical engineering)\\
+\multicolumn{3}{l}{Development and validation of imaging biomarkers of biological brain aging}
 \end{tabular}
 
+\bigskip
 \bigskip
 
 Pedagogical talks for researchers in neuroscience on specific
@@ -327,32 +334,27 @@ statistical tools/issues:
 \item \href{https://bozenne.github.io/doc/Talks/2022-XNRU-pooling.pdf}{The data-processing multiverse: achieving reconciliation for
 Christmas} (NRU, 2022).
 \item \href{https://bozenne.github.io/doc/Talks/2026-Onco-reproducibleScience.pdf}{Statistical View on Reproducible Science} (Rigshospitalet Oncology’s Research Day).
+
+\clearpage
 \end{itemize}
 
 
-\resheading{Grants}
-\begin{tabular}{l@{ }l}
-2017-2019: MARIE CURIE Individual Fellowships (200 000\euro, EU H2020-MSCA-IF-2016 746850) \\
-2017-2020: Lundbeck Fellowships (140 000\euro, R231-2016-3236) \\
-2025-2026: Savværksejer Jeppe Juhl og hustru Ovita Juhls Mindelegat (70 000 \euro) \\
-2027-2031: Horizon Europe Framework Programme HLTH-2026-01 (320 000\euro, GREEN-CARE) \\
-\end{tabular}
+\resheading{Scientific publications \hfill 100+ on \href{https://pubmed.ncbi.nlm.nih.gov/?term=brice+ozenne}{pubmed}, 82 on \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{google scholar}.}
 
-\resheading{Publications in peer reviewed scientific journals \hfill \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{link google scholar}}
-\section*{\emph{Methodological} (5 selected publications)}
-\label{sec:org5b2d9bd}
+\section*{\emph{Methodological} (5 recent publications)}
+\label{sec:orgf874420}
 \begin{enumerate}
    \item \bibentry{baayen2025design}
    \item \bibentry{ozenne2025sensitivity}
-   \item \bibentry{fisher2025pitfalls}
+   \item \bibentry{fisher2025discordance}
    \item \bibentry{scheike2022efficient}
    \item \bibentry{ozenne2022controlling}
  \end{enumerate}
 
 \pagebreak[3]
 
-\section*{\emph{Clinical applications} (5 selected publications)}
-\label{sec:org08cbab2}
+\section*{\emph{Clinical applications} (5 recent publications)}
+\label{sec:org6a5a8f1}
 \begin{enumerate}[resume]
    \item \bibentry{dorfel2026prediction}
    \item \bibentry{larsen2025methodological}
@@ -360,6 +362,14 @@ Christmas} (NRU, 2022).
    \item \bibentry{larsen2025postpartum}
    \item \bibentry{kohler2023serotonin}
  \end{enumerate}
+
+\section*{Book}
+\label{sec:org133b948}
+
+Contributed with two chapters to the
+\href{https://www.routledge.com/Handbook-of-Generalized-Pairwise-Comparisons-Methods-for-Patient-Centric-Analysis/Buyse-Verbeeck-Saad-Backer-Deltuvaite-Thomas-Molenberghs/p/book/9781032488059}{Handbook
+of Generalized Pairwise Comparisons} (2025) edited By Marc Buyse et
+al.
 
 \bigskip
 \resheading{Software development}
@@ -389,9 +399,8 @@ average treatment effects. Methodology described in
 
 \item \textbf{DelayedGSD} (author and maintainer): design and analysis for group
 sequential trial with repeated measurements of a continous
-outcome. Methodology described in \citep{baayen202Xdesign} (to
-appear). Available on
-\href{https://github.com/bozenne/DelayedGSD}{Github}.
+outcome. Methodology described in \citep{baayen2025design}. Available
+on \href{https://github.com/bozenne/DelayedGSD}{Github}.
 \end{itemize}
 
 Package for \href{https://www.gnu.org/software/emacs/}{emacs}:
@@ -408,19 +417,18 @@ I review papers for several statistical journals including \href{https://onlinel
 Journal}, \href{https://onlinelibrary.wiley.com/journal/15410420}{Biometrics}, \href{https://www.jstatsoft.org/index}{Journal of statistical software}, \href{https://onlinelibrary.wiley.com/journal/10970258}{Statistics in
 Medicine}, and \href{https://www.degruyter.com/journal/key/ijb/html}{the International Journal of Biostatistics}.
 
-\resheading{Peer review}
-I have been involved in the planning, monitoring, and analysis in a
-number of Randomized Controlled Trials (RCTs):
+\resheading{Methodological guidance for clinical trials}
+I have been involved in the planning, monitoring, and analysis of Randomized Controlled Trials (RCTs)
+in phase I, II, and IV :
 \begin{itemize}
-\item Primary Trial Statistician: input about study design and sample
+\item \textbf{Primary Trial Statistician}: input about study design and sample
 size, address ethics committee queries, author Statistical Analysis
 Plans (SAPs), implement the analysis, and communication of the
-findings.
-\item Data and Safety Monitoring Board (DSMB): served as an independent
+findings. \newline \href{https://cdn.clinicaltrials.gov/large-docs/39/NCT05574439/SAP_001.pdf}{This link}
+contains an example of SAP - see \url{https://bozenne.github.io/Trials/} for more examples.
+\item \textbf{Data and Safety Monitoring Board (DSMB)}: served as an independent
 statistician for the interim data review.
 \end{itemize}
-
-See \url{https://bozenne.github.io/Trials/} for examples of trials.
 
 \resheading{Oral communications}
 Oral presentation at international conferences: 
@@ -459,7 +467,7 @@ Invited speaker at an international conference or at a university seminar:
 2022 &:&  	Benefit-risk assessment via generalized pairwise comparisons  \\
 && \href{http://www.cmstatistics.org/CMStatistics2022/programme.php}{CMStatistics}, London, England  \hfill (\href{https://bozenne.github.io/doc/Talks/2022-CMStatistics-GPC.pdf}{slides})  \\ [3mm]
 2026 &:& Using Generalized Pairwise Comparisons to compare the benefit-risk profile of two therapies  \\ 
-&& University of Munster \hfill (\href{https://bozenne.github.io/doc/Talks/2026-Munster-GPCbenefitRisk.pdf}{slides}) \\ [3mm]
+&& University of Munster, Germany \hfill (\href{https://bozenne.github.io/doc/Talks/2026-Munster-GPCbenefitRisk.pdf}{slides}) \\æ [æ3mm]
 \end{tabular}
 
 \bigskip
@@ -476,6 +484,9 @@ Chairman at international conferences:
 \bigskip
 
 Organisation of a workshop:
+
+\medskip
+
 \begin{tabular}{l@{ }l@{ }l}
 2021 &:& Analysis of repeated measurements with mixed models using the R package LMMstar (1h+3h) \\
 && Methods Week, Karolinska institute, Stockholm, Sweden  \hfill (\href{https://bozenne.github.io/doc/Talks/2021-KI-LMMstar.pdf}{slides}) \\

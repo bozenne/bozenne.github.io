@@ -1,13 +1,49 @@
-#+TITLE: Publication List
+#+TITLE: Scientific production 
 #+Author: Brice Ozenne
 
-* Scientific output     :ignore:                          
-#+LaTeX: \resheading{Scientific output \hfill \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{link google scholar}}
-** /Publications (methodological)/
+To facilitate the reading, I've dived my production into:
+- book chapter
+- methodological publications
+- clinical applications in psychedelic research \newline
+  @@latex:\hphantom{clinical applications in}@@ depression and
+  serotonergic antidepressant treatment \newline
+  @@latex:\hphantom{clinical applications in}@@ Sex hormones,
+  contraception, and mental health \newline
+  @@latex:\hphantom{clinical applications in}@@ Cardio-vascular disease \newline
+  @@latex:\hphantom{clinical applications in}@@ Oncology \newline
+  @@latex:\hphantom{clinical applications in}@@ Metabolic Medicine and Nutrition \newline
+  @@latex:\hphantom{clinical applications in}@@ Other neurological disorders \newline
+  @@latex:\hphantom{clinical applications in}@@ Basic neuroscience \newline
+  @@latex:\hphantom{clinical applications in}@@ Biomarker & Measurement Methodology \newline
+  @@latex:\hphantom{clinical applications in}@@ Ophthalmology:
+- software development
 
-Published:
+\bigskip
+\bigskip
+
+* Scientific output     :ignore:
+
+** Book chapter :ignore:
+#+LaTeX: \resheading{Book chapter (methodological)}
 #+BEGIN_EXPORT latex
  \begin{enumerate}
+    \item Chapter 3 (Inference) and Chapter 16 (An R software package
+  for GPC) in the Handbook of Generalized Pairwise Comparisons:
+  Methods for Patient-Centric Analysis (2025) Chapman and Hall/CRC
+  edited by Buyse, Marc et al. URL:
+  \url{https://doi.org/10.1201/9781003390855}
+\end{enumerate}
+#+END_EXPORT
+
+** Publications (methodological) :ignore:
+#+LaTeX: \resheading{Publications (methodological)}
+#+BEGIN_EXPORT latex
+ \begin{enumerate}[resume]
+    \item \bibentry{dorfel2026estimating}
+    \item \bibentry{baayen2025design}
+    \item \bibentry{ozenne2025sensitivity}
+    \item \bibentry{fisher2025discordance}
+    \item \bibentry{piffoux2024restricted}
     \item \bibentry{giai2023individualized}
     \item \bibentry{scheike2022efficient}
     \item \bibentry{ozenne2022controlling}
@@ -25,83 +61,154 @@ Published:
   \end{enumerate}
 #+END_EXPORT
 
-# In revision:
-# #+BEGIN_EXPORT latex
-# \begin{enumerate}[resume]
-#    \item
-# \end{enumerate}
-# #+END_EXPORT
 
-In preparation
+\clearpage
+
+** /Publications (clinical applications)/ :ignore:
+#+LaTeX: \resheading{Publications (clinical applications)}
+
+*** Psychedelic research
+- experimental data (human and animal)
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
-    \item \bibentry{ozenne202Xsensitivity}
-    \item \bibentry{ozenne202Xmarginal}
-    \item \bibentry{baayen202Xdesign}
+    \item \bibentry{Holze2026lsd}
+    \item \bibentry{Johansen2026psilocybin}
+    \item \bibentry{McCulloch2026multi}
+    \item \bibentry{BrendstrupBrix2026effects}
+    \item \bibentry{larsen2026psychedelic}
+    \item \bibentry{larsen2025acute}
+    \item \bibentry{olsen2022psilocybin}
+    \item \bibentry{sondergaard2022lasting}
+    \item \bibentry{drummond2022psilocybin}
+    \item \bibentry{mcculloch2022lasting}
+    \item \bibentry{madsen2021psilocybin}
+    \item \bibentry{dea2021brain}
+    \item \bibentry{raval2021single}
+    \item \bibentry{donovan2021effects}
+    \item \bibentry{madsen2020single}
+\end{enumerate}
+#+END_EXPORT
+
+*** Depression and serotonergic antidepressant treatment
+- one single arm clincal trial citep:dam2025effect otherwise mainly observational data
+#+BEGIN_EXPORT latex
+\begin{enumerate}[resume]
+    \item \bibentry{Miskowiak2026amygdala}
+    \item \bibentry{dam2025effect}
+    \item \bibentry{dam2022evaluating}
+    \item \bibentry{kohler2022concurrent}
+    \item \bibentry{fisher2022emotional}
+    \item \bibentry{ip2021eeg}
+    \item \bibentry{brandt2021reward}
+    \item \bibentry{ip2021pretreatement}
+    \item \bibentry{dam2020hot}
+    \item \bibentry{hjordt2018self}
+\end{enumerate}
+#+END_EXPORT
+
+*** Sex hormones, contraception, and mental health
+- real world data and clinical trial data
+#+BEGIN_EXPORT latex
+\begin{enumerate}[resume]
+    \item \bibentry{larsen2026effect}
+    \item \bibentry{rezai2026role}
+    \item \bibentry{larsen2025methodological}
+    \item \bibentry{morssinkhof2025cortisol}
+    \item \bibentry{larsen2025postpartum}
+    \item \bibentry{larsen2024association}
+    \item \bibentry{larsen2022impact}
+    \item \bibentry{hoghe2021MAMA}
+    \item \bibentry{hogsted2021stress}
+    \item \bibentry{larsen2020oral}
 \end{enumerate}
 #+END_EXPORT
 
 \clearpage
 
-** /Publications (clinical applications)/
-
+*** Cardio-vascular disease
+- real world data (danish registry data)
 #+BEGIN_EXPORT latex
- \begin{enumerate}[resume]
-    \item \bibentry{hvid2023myopia}
-    \item \bibentry{kohler2023serotonin}
-    \item \bibentry{olsen2022psilocybin}
-    \item \bibentry{nasser2022reliability}
-    \item \bibentry{dam2022evaluating}
-    \item \bibentry{sondergaard2022lasting}
-    \item \bibentry{armand2022brain}
-    \item \bibentry{kohler2022concurrent}
-    \item \bibentry{armand2022acute}
-    \item \bibentry{armand2022brain}
-    \item \bibentry{fisher2022emotional}
-    \item \bibentry{beaman2022blood}
-    \item \bibentry{drummond2022psilocybin}
-    \item \bibentry{larsen2022impact}
-    \item \bibentry{mcculloch2022lasting}
-    \item \bibentry{ip2021eeg}
-    \item \bibentry{madsen2021psilocybin}
-    \item \bibentry{joergensen2021default}
-    \item \bibentry{brandt2021reward}
-    \item \bibentry{dea2021brain}
-    \item \bibentry{ip2021pretreatement}
-    \item \bibentry{hoghe2021MAMA}
-    \item \bibentry{raval2021single}
-    \item \bibentry{hogsted2021stress}
-    \item \bibentry{donovan2021effects}
+\begin{enumerate}[resume]
+    \item \bibentry{toft2024individualised}
     \item \bibentry{lee2020absolute}
-    \item \bibentry{hansen2020visual}
-    \item \bibentry{spies2020common}
-    \item \bibentry{larsen2020oral}
-    \item \bibentry{thystrup2020severity}
-    \item \bibentry{dam2020hot}x
-    \item \bibentry{hjordt2020psychometric}
-    \item \bibentry{beliveau2020structure}
-    \item \bibentry{madsen2020single}
+    \item \bibentry{staerk2018standard}
+    \item \bibentry{staerk2017resumption}
+    \item \bibentry{staerk2016ischaemic}
+\end{enumerate}
+#+END_EXPORT
+
+*** Oncology:
+- clincal trial data
+#+BEGIN_EXPORT latex
+\begin{enumerate}[resume]
+     \item \bibentry{peron2016net}
+     \item \bibentry{peron2016assessment}
+\end{enumerate}
+#+END_EXPORT
+
+*** Metabolic Medicine and Nutrition
+- experimental data (clinical trial or animal experiment)
+#+BEGIN_EXPORT latex
+\begin{enumerate}[resume]
+    \item \bibentry{Bredum2026semaglutide}
+    \item \bibentry{kopp2024effects}
+\end{enumerate}
+#+END_EXPORT
+
+*** Other neurological disorders (alzheimer, epilepsy, stroke, concussion)
+- observational data (from the clinic)
+#+BEGIN_EXPORT latex
+\begin{enumerate}[resume]
+    \item \bibentry{FinkJensen2026preoperative}
+    \item \bibentry{beaman2022blood}
     \item \bibentry{ozenne2019individualized}
     \item \bibentry{ebert2019molecular}
-    \item \bibentry{madsen2019psychedelic}
     \item \bibentry{tozlu2019comparison}
-    \item \bibentry{ip2018pre}
-    \item \bibentry{borgsted2018amygdala}
-    \item \bibentry{hjordt2018self}
     \item \bibentry{foged2018verbal}
-    \item \bibentry{staerk2018standard}
+    \item \bibentry{ozenne2015evaluation}
+    \item \bibentry{hermitte2013very}
+\end{enumerate}
+#+END_EXPORT
+
+    
+*** Basic neuroscience
+- observational data, historical cohorts (CIMBI database, UK biobank, \ldots)
+#+BEGIN_EXPORT latex
+\begin{enumerate}[resume]
+    \item \bibentry{stenbaek2026association}
+    \item \bibentry{dorfel2026prediction}
+    \item \bibentry{armand2022brain}
+    \item \bibentry{armand2022brain}
+    \item \bibentry{joergensen2021default}
+    \item \bibentry{hansen2020visual}
+    \item \bibentry{spies2020common}
+    \item \bibentry{thystrup2020severity}
+    \item \bibentry{beliveau2020structure}
+    \item \bibentry{borgsted2018amygdala}
     \item \bibentry{hjordt2017season}
     \item \bibentry{beliveau2017high}
     \item \bibentry{stenbaek2017brain}
-    \item \bibentry{staerk2017resumption}
     \item \bibentry{fisher2017bdnf}
+\end{enumerate}
+#+END_EXPORT
+
+*** Biomarker & Measurement Methodology                           
+#+BEGIN_EXPORT latex
+\begin{enumerate}[resume]
+    \item \bibentry{nasser2022reliability}
+    \item \bibentry{hjordt2020psychometric}
+    \item \bibentry{ip2018pre}
     \item \bibentry{foged2017safety}
-    \item \bibentry{peron2016net}
-    \item \bibentry{staerk2016ischaemic}
-    \item \bibentry{peron2016assessment}
-    \item \bibentry{ozenne2015evaluation}
-    \item \bibentry{hermitte2013very}
-  \end{enumerate}
+\end{enumerate}
+#+END_EXPORT
+
+
+*** Ophthalmology:
+- clincal trial data
+#+BEGIN_EXPORT latex
+\begin{enumerate}[resume]
+    \item \bibentry{hvid2023myopia}
+\end{enumerate}
 #+END_EXPORT
 
 \clearpage
@@ -131,6 +238,11 @@ Packages for the [[https://www.r-project.org/][R]] software:
   citep:ozenne2017riskregression and
   citep:ozenne2020estimation. Available on [[https://cran.r-project.org/web/packages/riskRegression/index.html][CRAN]] and on [[https://github.com/tagteam/riskRegression][Github]].
 
+- *DelayedGSD* (author and maintainer): design and analysis for group
+  sequential trial with repeated measurements of a continous
+  outcome. Methodology described in citep:baayen2025design. Available
+  on [[https://github.com/bozenne/DelayedGSD][Github]].
+
 Package for [[https://www.gnu.org/software/emacs/][emacs]]:
 - *emacs-config* (author and maintainer) : Configuration files for
   emacs to ease the interaction with
@@ -148,7 +260,7 @@ Package for [[https://www.gnu.org/software/emacs/][emacs]]:
 #+LANGUAGE: en
 #+LaTeX_CLASS: org-article
 #+LaTeX_CLASS_OPTIONS: [12pt]
-#+OPTIONS:   title:nil author:nil toc:nil todo:nil
+#+OPTIONS:   title:t author:t toc:nil todo:nil
 #+OPTIONS:   H:3 num:t 
 #+OPTIONS:   TeX:t LaTeX:t
 #+options: num:nil

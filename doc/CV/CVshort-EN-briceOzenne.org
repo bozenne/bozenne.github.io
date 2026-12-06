@@ -19,7 +19,7 @@
 \begin{tabular*}{7in}{ll@{ }l}
 	Nationality&:& french  \\
 	Age&:& 36  \\
-	Personal Evmail&:& \url{brice.mh.ozenne@gmail.com} \\ 
+	Personal Email&:& \url{brice.mh.ozenne@gmail.com} \\ 
         Personal Website&:& \url{https://bozenne.github.io/} \\
         Github&:& \url{https://github.com/bozenne/} \\
 \end{tabular*}
@@ -31,15 +31,16 @@
 
 * Current position                                          :ignore:
 #+LaTeX: \resheading{Current position}
-#+BEGIN_EXPORT latex
-\begin{tabular}{l@{ }l}
-	October 2023- Now:& \textbf{Associate professor in biostatistics} with a shared position between \\ [2mm]
-	& - the \href{https://publichealth.ku.dk/about-the-department/biostat/}{Section of Biostatistics}, University of Copenhagen (KU) \\
-	& \O{}ster Farimagsgade 5, 1014 Copenhagen, Denmark \\ [2mm]
-	& - the \href{https://nru.dk}{Neurobiology Research Unit} (NRU) \\
-	& Copenhagen University Hospital, Rigshospitalet, Copenhagen, Denmark \\ [2mm]
-\end{tabular}
-#+END_EXPORT
+Since october 2023: *Associate professor in biostatistics* with a shared position between
+- a research unit in biostatistics
+  @@latex:\href{https://publichealth.ku.dk/about-the-department/biostat/}{Section
+  of Biostatistics}@@ \hfill (UCPH) \newline University of Copenhagen,
+  Copenhagen, Denmark.
+- a research unit in neuroscience
+  @@latex:\href{https://nru.dk}{Neurobiology
+  Research Unit}@@ \hfill (NRU) \newline Copenhagen University
+  Hospital, Rigshospitalet, Copenhagen, Denmark.
+
 #+LaTeX: \begin{justify}
 where I do research in biostatistics along with a consulting and
 teaching activity in statistics. My research identifies methodological
@@ -47,20 +48,20 @@ needs in medical studies, builds solutions based on mathematical and
 probabilistic arguments, and implements them in software available to
 practitioners and other statisticians. It includes the *development of
 multivariate models* (mixed models, latent variable models,
-generalized pairwise comparisons), particularly in neuroscience and
-clinical trials, and handling of *censored, missing, or truncated data* in
-longitudinal or time to event analyses.
+generalized pairwise comparisons) and handling of *censored, missing,
+or truncated data* in longitudinal or time to event analyses. Main
+areas of applications are neuroscience, oncology, and clinical trials.
 #+LaTeX: \end{justify}
 
 * Education                                                          :ignore:
 #+LaTeX: \resheading{Education and research carrier}
 #+BEGIN_EXPORT latex
 \begin{tabular}{l@{ }l}
-2020 - 2023 : & Assistant professor in biostatistics with a shared positive between KU and NRU \\
-2020 - 2015 : & Post-doc in biostatistics with a shared positive between KU and NRU \\
+2020 - 2023 : & Assistant professor in biostatistics with a shared positive between UCPH and NRU \\
+2020 - 2015 : & Post-doc in biostatistics with a shared positive between UCPH and NRU \\
 2012 - 2015 : & Ph.D. in biostatistics, University Lyon 1, Lyon, France. \\
               & Thesis Title: \href{https://tel.archives-ouvertes.fr/tel-01233049/document}{Statistical modelling for the prognosis of stroke patients.} \\ 
-2011 - 2012 : & Master’s degree in biostatistics (\href{https://clarolineconnect.univ-lyon1.fr/icap_website/299/5381}{M2 B3S}), University Lyon 1, Lyon, France. \\ 
+2011 - 2012 : & Master’s degree in biostatistics (M2 B3S), University Lyon 1, Lyon, France. \\ 
 2009 - 2012 : & Engineering diploma from the École Centrale de Lyon, Lyon, France. \\
               & Erasmus at Politecnico di Milano (2nd semester 2011). \\
 \end{tabular}
@@ -82,9 +83,9 @@ longitudinal or time to event analyses.
 
 #+BEGIN_EXPORT latex
 \begin{tabular}{l@{ }l}
-\href{https://absalon.ku.dk/courses/68009}{Survival analysis}&: Master \& Phd students in statistics \\
+Survival analysis&: \href{https://efteruddannelse.kurser.ku.dk/course/2026-2027/NMAK16019U}{Master} \& Phd students in statistics \\
 \href{https://absalon.ku.dk/courses/47665}{Statistical analysis of repeated measurements}&: Ph.d. students in medical sciences  \\
-\href{https://absalon.ku.dk/courses/58764}{Epidemiological methods in medical research}&: Ph.d. students in medical sciences \\
+Epidemiological methods in medical research&: Ph.d. students in medical sciences \\
 \end{tabular}
 #+END_EXPORT
 
@@ -92,8 +93,8 @@ longitudinal or time to event analyses.
 
 \vspace{-0.25cm}
 
-#+LaTeX: \resheading{Publications}
-100+ on \href{https://pubmed.ncbi.nlm.nih.gov/?term=brice+ozenne}{pubmed}, 82 on \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{google scholar}. Some recently published:
+#+LaTeX: \resheading{Scientific publications \hfill 100+ on \href{https://pubmed.ncbi.nlm.nih.gov/?term=brice+ozenne}{pubmed}, 82 on \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{google scholar}}
+Examples of recent publications:
 #+BEGIN_EXPORT latex
 \begin{itemize}
     \item \bibentry{ozenne2025sensitivity}
@@ -106,15 +107,17 @@ longitudinal or time to event analyses.
 \vspace{-0.5cm}
 
 * Clinical trials                                                    :ignore:
-#+LaTeX: \resheading{Methodological guidance for clinical trials}
+#+LaTeX: \resheading{Methodological guidance for Randomized Controlled Trials (RCTs)}
 
 I have been involved in the planning, monitoring, and analysis in a
-number of Randomized Controlled Trials (RCTs). See
-https://bozenne.github.io/Trials/ for examples of trials and
-Statistical Analysis Plans where I am the primary statistician.
+number of RCTs. \href{https://cdn.clinicaltrials.gov/large-docs/39/NCT05574439/SAP_001.pdf}{Here}
+is an example of Statistical Analysis Plan, see
+https://bozenne.github.io/Trials/ for more examples of trials (Phase
+I, II, IV) where I am the primary statistician.
 
 * Software development                 :ignore:
-#+LaTeX: \resheading{Selected software \hfill (packages for the \href{https://www.r-project.org/}{R software})}
+#+LaTeX: \resheading{Software development \hfill (packages for the \href{https://www.r-project.org/}{R software})}
+Examples of software:
 
 - *LMMstar* (author and maintainer) : linear mixed model via
   covariance structure. Inference in small sample, test linear and
@@ -125,7 +128,6 @@ Statistical Analysis Plans where I am the primary statistician.
   pairwise comparisons, including recent developments to handle
   right-censoring citep:ozenne2021asymptotic. Available on [[https://cran.r-project.org/web/packages/BuyseTest/index.html][CRAN]] and on
   [[https://github.com/bozenne/BuyseTest][Github]].
-
 
 
 

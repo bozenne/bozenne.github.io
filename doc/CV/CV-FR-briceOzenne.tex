@@ -1,4 +1,4 @@
-% Created 2026-12-03 Thu 12:27
+% Created 2026-12-06 Sun 09:58
 % Intended LaTeX compiler: pdflatex
 \documentclass[12pt]{article}
 
@@ -165,7 +165,7 @@ and (1.75,0.4) .. cycle;
 \begin{minipage}{0.75\linewidth}
 \begin{tabular*}{7in}{ll@{ }l}
 	Nationalité&:& français  \\
-	Age&:& 36  \\
+	Âge&:& 36  \\
 	Courriel &:& \url{brice.mh.ozenne@gmail.com} \\ 
         Site web &:& \url{https://bozenne.github.io/} \\
         Github&:& \url{https://github.com/bozenne/} \\
@@ -175,151 +175,155 @@ and (1.75,0.4) .. cycle;
 
 \bigskip
 
-\resheading{Current position}
-\begin{tabular}{l@{ }l}
-	Depuis octobre 2023:& \textbf{Professeur associé en biostatistics} à l'interface entre \\ [2mm]
-	& - Une unité de recherche en biostatistique \\
-	& \href{https://biostat.ku.dk/staff_/?pure=en/persons/540231}{Section de biostatistique}, Université de Copenhague \\
-	& \O{}ster Farimagsgade 5, 1014 Copenhague, Danemark \\ [2mm]
-	& - Une unité de recherche en neurosciences: \\
-	& \href{https://nru.dk/index.php/staff-list/post-docs/110-brice-ozenne}{Neurobiology Research Unit} (NRU) \\
-	& Hôpital universitaire de Copenhague, Rigshospitalet \\
-	& Bâtiment 6931, Blegdamsvej 9, DK-2100 Copenhague, Danemark \\ [2mm]
-\end{tabular}
-where I do research in biostatistics along with a consulting and
-teaching activity in statistics. My methodological work is organized
-around three topics:
+\resheading{Poste actuel}
+
+Depuis octobre 2023: \textbf{Professeur associé en biostatistique} à l'interface entre
 \begin{itemize}
-\item the development of \textbf{multivariate models} for data analysis in
-neuroscience, mainly latent variable models (LVM) and mixed models
-(LMM) - see publications
-\cite{ebert2019molecular,stenbaek2017brain,fisher2017bdnf}.  I study
-how to perform statistical \textbf{estimation and inference in small
-samples} \citep{ozenne2020small} as well as efficient corrections for
-\textbf{multiple testing} \citep{ozenne2022controlling}. These developments
-are available in the R packages \texttt{lavaSearch2} (LVM) and \texttt{LMMstar}
-(LMM).
-
-\item the extension of \textbf{generalized pairwise comparisons} (GPC), e.g. to
-handle right-censoring \citep{ozenne2021asymptotic}, restriction time
-\citep{piffoux2024restricted}, or perform reliable statistical
-inference with more than two groups. GPC is a method able to handle
-multiple and heterogeneous endpoints which is especially relevant to
-assess the benefit-risk balance of a treatment. This is critical for
-assessing chemotherapies w.r.t. gains in survival and side effects
-\citep{peron2016net,peron2016assessment}.
-
-\item Handling delayed endpoints when designing and analyzing \textbf{group
-sequential trials}. A typical application would be a trial on
-anti-depressant where the outcome is the depression score after 1
-month of treatment and one would like to have one or several interim
-analyzes to have the possibility to stop early for efficacy of
-futility. This work has lead to a tutorial paper
-\citep{baayen2025design} and a companion software package called
-\texttt{delayedGSD} hosted on Github. It includes sample size
-calculation, determination of efficacy/futility/decision boundaries,
-p-values, confidence intervals, and median unbiased
-estimates.
+\item Une unité de recherche en biostatistique
+\href{https://publichealth.ku.dk/about-the-department/biostat/}{Section
+  de biostatistiques} \hfill (UCPH) \newline Université de Copenhague, Copenhague, Danemark
+\item Une unité de recherche en neurosciences:
+\href{https://nru.dk}{Neurobiology
+  Research Unit} \hfill (NRU) \newline Hôpital universitaire de Copenhague,
+Rigshospitalet, Copenhague, Danemark
 \end{itemize}
 
-\resheading{Skills}
+J'y mène des recherches en biostatistique ainsi qu'une activité de
+conseil et d'enseignement en statistique. Mes travaux méthodologiques
+s'articulent autour de trois axes :
+\begin{itemize}
+\item Le développement de \textbf{modèles multivariés} pour l'analyse de données
+en neurosciences, principalement les modèles à variables latentes
+(LVM) et les modèles mixtes (LMM) — voir les publications
+\cite{ebert2019molecular,stenbaek2017brain,fisher2017bdnf}. J'étudie
+comment réaliser \textbf{l'estimation et l'inférence statistique sur de
+petits échantillons} \citep{ozenne2020small} ainsi que des
+\textbf{corrections efficaces pour tests multiples}
+\citep{ozenne2022controlling}. Ces développements sont disponibles
+dans les packages R lavaSearch2 (LVM) et LMMstar (LMM).
+\item L'extension des \textbf{comparaisons par paires généralisées} (GPC), par
+exemple pour gérer la censure à droite \citep{ozenne2021asymptotic},
+le temps de restriction \citep{piffoux2024restricted}. La méthode GPC
+permet de traiter des critères d'évaluation multiples et
+hétérogènes, ce qui est particulièrement pertinent pour évaluer la
+balance bénéfice-risque d'un traitement. Cela est essentiel pour
+évaluer les chimiothérapies au regard des gains de survie et des
+effets secondaires \citep{peron2016net,peron2016assessment}.
+\item La gestion des critères de jugement différés lors de la \textbf{conception
+et de l'analyse d'essais séquentiels groupés}. Une application
+typique serait un essai sur un antidépresseur où le critère de
+jugement est le score de dépression après 1 mois de traitement, et
+où l'on souhaite effectuer une ou plusieurs analyses intermédiaires
+afin de pouvoir arrêter l'essai prématurément pour efficacité ou
+futilité. Ce travail a donné lieu à un article tutoriel
+\citep{baayen2025design} et à un logiciel compagnon nommé \texttt{delayedGSD}
+hébergé sur Github. Il comprend le calcul de la taille
+d'échantillon, la détermination des valeurs critiques
+d'efficacité/futilité/arrêt du recrutement, les p-values, les
+intervalles de confiance et les estimateurs médians débiaisés.
+\end{itemize}
 
-\section*{\emph{Language}}
-\label{sec:org0f7d629}
-French (native language), english (fluent), danish (intermediate),
-basics in italian.
 
-\section*{\emph{Software}}
-\label{sec:orgfe160e7}
-Proficient in \Rlogo{}, \LaTeX{} and \href{https://orgmode.org/}{orgmode}. \\ 
-Basic knowledge but common use of \Cpp{}, lisp (for \href{https://www.gnu.org/software/emacs/}{GNU Emacs}) and
-git/github (via \href{https://magit.vc/}{magit}).
-\resheading{Education and research carrier}
+\resheading{Formation et cursus de recherche}
 \begin{tabular}{l@{ }l}
-2022 - 2023 : & Course in teaching and learning in higher education (Universitetspædagogikum) \\
-2020 - 2023 : & Assistant professor in biostatistics with a shared positive between: \\
-              & \emph{University of Copenhagen}: researcher and teacher at the Graduate School \\
-              & of Health and Medical Sciences \\ 
-              & \emph{Copenhagen University Hospital}: consultant \\
-              & Development of a 'user-friendly' mixed model package (\texttt{LMMstar} package), \\
-              & a package for designing and analyzing groups sequential trials (\texttt{DelayedGSD} package), \\
-              & and extension of the \texttt{BuyseTest} package (H-decomposition, restriction time) \\ [3mm]
-2020 - 2015 : & Post-doc in biostatistics with a shared positive between: \\
-              & \emph{University of Copenhagen}: researcher and teacher at the Graduate School \\
-              & of Health and Medical Sciences \\ 
-              & \emph{Copenhagen University Hospital}: consultant and leader of the data analysis work package \\ 
-              & of the \href{https://np.nru.dk/}{Neuropharm} project  \\ 
-              & Development of small sample corrections and multiple testing adjustment for LVM \\
-              & and robust estimators of treatment effect for registry data analysis \\
-              & (respective R packages: \texttt{lavaSearch2} and \texttt{riskRegression}) \\ [3mm]
-2012 - 2015 : & Ph.D. in biostatistics, University Lyon 1, Lyon, France. \\
-              & Thesis Title: \href{https://tel.archives-ouvertes.fr/tel-01233049/document}{Statistical modelling for the prognosis of stroke patients.} \\ 
-              & Advisor: Pr. Delphine Maucort-Boulch and Pr. Norbert Nighoghossian \\
-              & Start of the \texttt{BuyseTest} package emulating a SAS macro. \\ [3mm]
-2011 - 2012 : & Master’s degree in biostatistics (\href{https://clarolineconnect.univ-lyon1.fr/icap_website/299/5381}{M2 B3S}), University Lyon 1, Lyon, France. \\ 
-              & Carried out in double degree with the École Centrale de Lyon. \\ [3mm]
-2009 - 2012 : & Engineering diploma from the École Centrale de Lyon, Lyon, France. \\
-              & Erasmus at Politecnico di Milano (2nd semester 2011). \\
+2022 - 2023 : & Formation à l'enseignement et à l'apprentissage dans l'enseignement supérieur  \\
+2020 - 2023 : & Professeur assistant en biostatistique avec un poste partagé entre UCPH et NRU \\
+              & Développement de la librairie \Rlogo \texttt{LMMstar}: modèles mixtes dans les essais cliniques, \\
+              & de la librairie \Rlogo \texttt{DelayedGSD}: conception et analyse d'essais séquentiels groupés, \\
+              & et extension de la librairie \Rlogo \texttt{BuyseTest}: analyse multicritères \\ [3mm]
+2020 - 2015 : & Post-doctorant en biostatistique avec un poste partagé entre UCPH et NRU \\
+              & Consultant et responsable d'une partie du projet \href{https://np.nru.dk/}{Neuropharm}  \\ 
+              & Inférence en petits échantillons et ajustements pour tests multiples pour les LVM \\
+              & Estimateurs robustes pour l'analyse des données de registres  \\
+              & (librairie \Rlogo \texttt{lavaSearch2} et \texttt{riskRegression}) \\ [3mm]
+2012 - 2015 : & Doctorat en biostatistique, Université Lyon 1, Lyon, France. \\
+              & Titre de la thèse: \href{https://tel.archives-ouvertes.fr/tel-01233049/document}{Modélisation statistique pour le pronostic de
+patients atteints d'AVC} \\ 
+              & Encadrants: Pr. Delphine Maucort-Boulch et Pr. Norbert Nighoghossian \\
+              & Début de la librairie \Rlogo \texttt{BuyseTest} émulant une macro SAS. \\ [3mm]
+2011 - 2012 : & Master 2 en biostatistique (M2 B3S), Université Lyon 1, Lyon, France. \\ 
+              & Réalisé en double diplôme avec l'École Centrale de Lyon. \\ [3mm]
+2009 - 2012 : & Diplôme d'ingénieur de l'École Centrale de Lyon, Lyon, France. \\
+              & Lyon, France. Séjour Erasmus au Politecnico di Milano (2e semestre 2011). \\
+\end{tabular}
+
+
+\resheading{Compétences}
+
+\section*{\emph{Langues}}
+\label{sec:org8ae9e4b}
+Français (langue maternelle), anglais (courant), danois
+(intermédiaire), notions d'italien.
+
+\section*{\emph{Logiciels}}
+\label{sec:org34af96c}
+Maîtrise de \Rlogo{}, \LaTeX{} et \href{https://orgmode.org/}{orgmode}. \\ 
+Connaissances de base en \Cpp{}, lisp (pour \href{https://www.gnu.org/software/emacs/}{GNU Emacs}) et
+git/github (via \href{https://magit.vc/}{magit}).
+\resheading{Financements}
+\begin{tabular}{l@{ }l}
+2017-2019: MARIE CURIE Individual Fellowships (200 000\euro, EU H2020-MSCA-IF-2016 746850) \\
+2017-2020: Lundbeck Fellowships (140 000\euro, R231-2016-3236) \\
+2025-2026: Savværksejer Jeppe Juhl og hustru Ovita Juhls Mindelegat (70 000 \euro) \\
+2027-2031: Horizon Europe Framework Programme HLTH-2026-01 (320 000\euro, GREEN-CARE) \\
 \end{tabular}
 
 \clearpage
 
-\resheading{Teaching and supervision}
+\resheading{Enseignement et encadrement}
 
-Current teaching activity for Master/Phd students in statistics:
-
-\smallskip
-
-\begin{tabular}{l@{ }l}
-2023 - 2026 : & \href{https://absalo1n.ku.dk/courses/68009}{Survival analysis} (Master level, course director Frank Eriksson). \\
-              & 6 lectures of 4 hours and 6 practicals of 1 or 2 hours\\
-2026 : & \href{https://absalon.ku.dk/courses/94497}{Survival analysis} (Phd level, course director Thomas Scheike). \\
-              & 1.5 day mixing lectures and practicals \\
-\end{tabular}
-
-\smallskip
-
-and Phd students in medical sciences:
+Activité d'enseignement actuelle avec des étudiants en statistiques
+niveau Master/Doctorat:
 
 \smallskip
 
 \begin{tabular}{l@{ }l}
-2015 - 2026 : & \href{https://absalon.ku.dk/courses/47665}{Statistical analysis of repeated measurements} (course director Julie Forman). \\
-              & 3 lectures of 3 hours and 6 practicals of 3 hours\\
-              & Development of a dedicated \Rlogo package for the course (\href{https://cran.r-project.org/web/packages/LMMstar/index.html}{LMMstar}) \\
-2021 - 2026 : & \href{https://absalon.ku.dk/courses/58764}{Epidemiological methods in medical research} as course director. \\
-              & 3.5 lectures of 3 hours, 7 practical of 3 hours, 1/2 day student presentations \\
+2023 - 2026 : & Analyse de survie  (\href{https://efteruddannelse.kurser.ku.dk/course/2026-2027/NMAK16019U}{niveau Master}, responsable du cours Frank Eriksson) \\
+              & 6 cours magistraux de 4 heures et 6 travaux pratiques de 1 ou 2 heures. \\
+2026 : & Analyse de survie (niveau Doctorat, responsable du cours Thomas Scheike) \\
+       & 1,5 jour mêlant cours magistraux et travaux pratiques. \\
 \end{tabular}
 
 \smallskip
 
-See my \href{https://bozenne.github.io/doc/CV/TP-EN-briceOzenne.pdf}{teaching portofilio} (from 2023) for examples of pedagogical development projects, training, and approach.
+avec des doctorants en sciences médicales :
+
+\smallskip
+
+\begin{tabular}{l@{ }l}
+2015 - 2026 : & \href{https://absalon.ku.dk/courses/47665}{Analyse statistique des mesures répétées} (responsable du cours Julie Forman). \\
+              & 3 cours magistraux de 3 heures et 6 travaux pratiques de 3 heures. \\
+              & Développement d'une librairie \Rlogo dédiée pour le cours (\href{https://cran.r-project.org/web/packages/LMMstar/bindex.html}{LMMstar}) \\
+2021 - 2026 : & Méthodes épidémiologiques en recherche médicale en tant que responsable du cours. \\
+              & 4 cours magistraux de 3 heures, 7 travaux pratiques de 3 heures, 1/2 journée de présentations étudiantes \\
+\end{tabular}
+
+\smallskip
+
+Pour des exemples de projets pédagogiques, les formations que j'ai
+suivies et mon approche pédagogique voir mon \href{https://bozenne.github.io/doc/CV/TP-EN-briceOzenne.pdf}{portfolio d'enseignement} (datant de 2023).
 
 \bigskip
 
-Supervision of students: 
+Étudiants récemment encadrés:
 
 \medskip
 
 \begin{tabular}{l@{ }l@{ }l}
-2026 &:& Noah Degoulange (Master in Public Health - Biostatistics)\\
-\multicolumn{3}{l}{Modelling the subjective temporal experience in healthy humans after psilocybin intake.} \\ [3mm]
-2025 &:& Rasmus Emil Stampe Skousen (Master in Statistics)\\
-\multicolumn{3}{l}{Interval Censoring in the Irreversible Markov Illness–Death Model.} \\ [3mm]
-2023 &:& Tanne Ebert Jørgensen and Johanne Triantafyllou Lorenzen (Master in epidemiology)\\
-\multicolumn{3}{l}{Childcare and symptoms of ADHD in the Danish population.} \\ [3mm]
-2021 &:& Ramlah Sara Rehman (Bachelor in data science)\\
-\multicolumn{3}{l}{An Analysis of Clustering Algorithms: Clustering Trajectories of the Cortisol Concentration.} \\ [3mm]
-2019 &:& Alice Brouquet-Laglaire (Master 2 in biostatistics)\\
-\multicolumn{3}{l}{Comparison of inference methods for generalized pairwise comparisons.} \\ [3mm]
-2014 &:& Ceren Tozlu (Master 2 in biostatistics)\\
-\multicolumn{3}{l}{Comparison of classification methods for tissue outcome after ischemic stroke \citep{tozlu2019comparison}.} \\ [3mm]
+2026 &:& Noah Degoulange (Master en Santé Publique - Biostatistique)\\
+\multicolumn{3}{l}{Modélisation de l'expérience temporelle subjective chez l'humain sain après la prise de psilocybine.} \\ [3mm]
+2025 &:& Rasmus Emil Stampe Skousen (Master en Statistique)\\
+\multicolumn{3}{l}{Censure par intervalle dans le modèle irréversible maladie-décès de Markov.} \\ [3mm]
+2024-2027 &:& Caroline Long (Doctorat en biostatistiques)\\
+\multicolumn{3}{l}{Analyse de médiation appliquée aux données d'imagerie médicale} \\ [3mm]
+2023-2026 &:& Ruben Dörfel (Doctorat en Génie biomédical)\\
+\multicolumn{3}{l}{Développement et validation de biomarqueurs d'imagerie du vieillissement cérébral biologique}
 \end{tabular}
 
 \bigskip
 
-Pedagogical talks for researchers in neuroscience on specific
-statistical tools/issues:
+Séminaires pédagogiques de statistiques pour les chercheurs en
+neurosciences (en anglais):
 \begin{itemize}
 \item \href{https://bozenne.github.io/doc/Talks/2017-XNRU-power.pdf}{Do we need more power?} (\href{https://www.nru.dk/images/News/NeurobiologyResearchUnit-Christmas-symposium2017.pdf}{NRU, 2017}).
 \item \href{https://bozenne.github.io/doc/Talks/2018-XNRU-DAGs.pdf}{To adjust or not adjust, that is the question} (NRU, 2018).
@@ -329,30 +333,24 @@ Christmas} (NRU, 2022).
 \item \href{https://bozenne.github.io/doc/Talks/2026-Onco-reproducibleScience.pdf}{Statistical View on Reproducible Science} (Rigshospitalet Oncology’s Research Day).
 \end{itemize}
 
+\clearpage
 
-\resheading{Grants}
-\begin{tabular}{l@{ }l}
-2017-2019: MARIE CURIE Individual Fellowships (200 000\euro, EU H2020-MSCA-IF-2016 746850) \\
-2017-2020: Lundbeck Fellowships (140 000\euro, R231-2016-3236) \\
-2025-2026: Savværksejer Jeppe Juhl og hustru Ovita Juhls Mindelegat (70 000 \euro) \\
-2027-2031: Horizon Europe Framework Programme HLTH-2026-01 (320 000\euro, GREEN-CARE) \\
-\end{tabular}
+\resheading{Publications scientifiques \hfill 100+ sur \href{https://pubmed.ncbi.nlm.nih.gov/?term=brice+ozenne}{pubmed}, 82 sur \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{google scholar}.}
 
-\resheading{Publications in peer reviewed scientific journals \hfill \href{https://scholar.google.com/citations?user=rJMNP7YAAAAJ&hl=fr}{link google scholar}}
-\section*{\emph{Methodological} (5 selected publications)}
-\label{sec:orgd4c770d}
+\section*{\emph{Méthodologie statistique} (5 publications récentes, en anglais)}
+\label{sec:org9adbf5a}
 \begin{enumerate}
    \item \bibentry{baayen2025design}
    \item \bibentry{ozenne2025sensitivity}
-   \item \bibentry{fisher2025pitfalls}
+   \item \bibentry{fisher2025discordance}
    \item \bibentry{scheike2022efficient}
    \item \bibentry{ozenne2022controlling}
  \end{enumerate}
 
 \pagebreak[3]
 
-\section*{\emph{Clinical applications} (5 selected publications)}
-\label{sec:orgbda7090}
+\section*{\emph{Applications cliniques} (5 publications récentes, en anglais)}
+\label{sec:org21e6ca0}
 \begin{enumerate}[resume]
    \item \bibentry{dorfel2026prediction}
    \item \bibentry{larsen2025methodological}
@@ -361,127 +359,139 @@ Christmas} (NRU, 2022).
    \item \bibentry{kohler2023serotonin}
  \end{enumerate}
 
+\section*{Livre}
+\label{sec:org0897f1c}
+
+Contribution de deux chapitres au
+\href{https://www.routledge.com/Handbook-of-Generalized-Pairwise-Comparisons-Methods-for-Patient-Centric-Analysis/Buyse-Verbeeck-Saad-Backer-Deltuvaite-Thomas-Molenberghs/p/book/9781032488059}{Handbook
+of Generalized Pairwise Comparisons} (2025) édité par Marc Buyse et co-auteurs.
+
 \bigskip
-\resheading{Software development}
+\resheading{Développement logiciel}
 
-Packages for the \href{https://www.r-project.org/}{R} software:
+Librairies pour le \href{https://www.r-project.org/}{logiciel} \Rlogo:
 \begin{itemize}
-\item \textbf{BuyseTest} (author and maintainer): implementation of generalized
-pairwise comparisons, including recent developments to handle
-right-censoring \citep{ozenne2021asymptotic}. Available on
-\href{https://cran.r-project.org/web/packages/BuyseTest/index.html}{CRAN}
-and on \href{https://github.com/bozenne/BuyseTest}{Github}.
+\item \textbf{BuyseTest} (auteur et mainteneur) : implémentation des comparaisons
+généralisées par paires, incluant des développements récents pour
+gérer la censure à droite \citep{ozenne2021asymptotic}. Disponible sur
+le \href{https://cran.r-project.org/web/packages/BuyseTest/index.html}{CRAN} et sur \href{https://github.com/bozenne/BuyseTest}{Github}.
 
-\item \textbf{lavaSearch2} (author and maintainer): Inference and diagnostic
-tools for latent variable models.  Methodology described in
-\citep{ozenne2020small} and \citep{ozenne2022controlling}. Available on
-\href{https://cran.r-project.org/web/packages/lavaSearch2/index.html}{CRAN} and on \href{https://github.com/bozenne/lavaSearch2}{Github}. .
+\item \textbf{lavaSearch2} (auteur et mainteneur) : outils d'inférence et de
+diagnostic pour les modèles à variables latentes. Méthodologie
+décrite dans \citep{ozenne2020small} et
+\citep{ozenne2022controlling}. Disponible sur le \href{https://cran.r-project.org/web/packages/lavaSearch2/index.html}{CRAN} et sur \href{https://github.com/bozenne/lavaSearch2}{Github}.
 
-\item \textbf{LMMstar} (author and maintainer) : linear mixed model via
-covariance structure (marginal formulation). Inference in small
-sample, test linear and non-linear combinations of parameters,
-multiple comparisons adjustment. Available on \href{https://cran.r-project.org/web/packages/LMMstar/index.html}{CRAN} and on \href{https://github.com/bozenne/LMMstar}{Github}.
+\item \textbf{LMMstar} (auteur et mainteneur) : modèle linéaire mixte via la
+structure de covariance (formulation marginale). Inférence sur
+petits échantillons, test de combinaisons linéaires et non linéaires
+de paramètres, ajustement pour comparaisons multiples. Disponible
+sur le \href{https://cran.r-project.org/web/packages/LMMstar/index.html}{CRAN} et sur \href{https://github.com/bozenne/LMMstar}{Github}.
 
-\item \textbf{riskRegression} (contributor): computation of absolute risks and
-average treatment effects. Methodology described in
-\citep{ozenne2017riskregression} and
-\citep{ozenne2020estimation}. Available on \href{https://cran.r-project.org/web/packages/riskRegression/index.html}{CRAN} and on \href{https://github.com/tagteam/riskRegression}{Github}.
+\item \textbf{riskRegression} (contributeur): calcul des risques absolus et des
+effets moyens du traitement. Méthodologie décrite dans
+\citep{ozenne2017riskregression} et
+\citep{ozenne2020estimation}. Disponible sur le \href{https://cran.r-project.org/web/packages/riskRegression/index.html}{CRAN} et sur \href{https://github.com/tagteam/riskRegression}{Github}.
 
-\item \textbf{DelayedGSD} (author and maintainer): design and analysis for group
-sequential trial with repeated measurements of a continous
-outcome. Methodology described in \citep{baayen202Xdesign} (to
-appear). Available on
-\href{https://github.com/bozenne/DelayedGSD}{Github}.
+\item \textbf{DelayedGSD} (auteur et mainteneur) : conception et analyse d'essais
+séquentiels groupés avec mesures répétées d'un critère de jugement
+continu. Méthodologie décrite dans \citep{baayen2025design}. Disponible
+sur \href{https://github.com/bozenne/DelayedGSD}{Github}.
 \end{itemize}
 
-Package for \href{https://www.gnu.org/software/emacs/}{emacs}:
+Librairie pour \href{https://www.gnu.org/software/emacs/}{emacs}:
 \begin{itemize}
-\item \textbf{emacs-config} (author and maintainer) : Configuration files for
-emacs to ease the interaction with
-R/C++/orgmode/latex/git. Disponible on \href{https://github.com/bozenne/emacs-config}{Github}.
+\item \textbf{emacs-config} (auteur et mainteneur) : fichiers de configuration
+pour Emacs facilitant l'interaction avec
+R/C++/orgmode/latex/git. Disponible sur \href{https://github.com/bozenne/emacs-config}{Github}.
 \end{itemize}
 
 \pagebreak[3]
 
-\resheading{Peer review}
-I review papers for several statistical journals including \href{https://onlinelibrary.wiley.com/journal/15214036}{Biometrical
-Journal}, \href{https://onlinelibrary.wiley.com/journal/15410420}{Biometrics}, \href{https://www.jstatsoft.org/index}{Journal of statistical software}, \href{https://onlinelibrary.wiley.com/journal/10970258}{Statistics in
-Medicine}, and \href{https://www.degruyter.com/journal/key/ijb/html}{the International Journal of Biostatistics}.
+\resheading{Évaluation par les pairs}
+J'évalue des articles pour plusieurs revues statistiques, notamment
+\href{https://onlinelibrary.wiley.com/journal/15214036}{Biometrical Journal}, \href{https://onlinelibrary.wiley.com/journal/15410420}{Biometrics}, \href{https://www.jstatsoft.org/index}{Journal of statistical software},
+\href{https://onlinelibrary.wiley.com/journal/10970258}{Statistics in Medicine} et \href{https://www.degruyter.com/journal/key/ijb/html}{the International Journal of
+Biostatistics}.
 
-\resheading{Peer review}
-I have been involved in the planning, monitoring, and analysis in a
-number of Randomized Controlled Trials (RCTs):
+\clearpage
+
+\resheading{Conseil méthodologique pour les essais cliniques}
+J'ai participé à la planification, au suivi et à l'analyse d'essais
+contrôlés randomisés (ECR) en phases I, II et IV :
 \begin{itemize}
-\item Primary Trial Statistician: input about study design and sample
-size, address ethics committee queries, author Statistical Analysis
-Plans (SAPs), implement the analysis, and communication of the
-findings.
-\item Data and Safety Monitoring Board (DSMB): served as an independent
-statistician for the interim data review.
+\item \textbf{Statisticien principal de l'essai} : contribution à la conception
+de l'étude et au calcul de la taille d'échantillon, réponses aux
+questions des comités d'éthique, rédaction des plans d'analyse
+statistique (SAP), mise en œuvre de l'analyse et communication des
+résultats. \href{https://cdn.clinicaltrials.gov/large-docs/39/NCT05574439/SAP_001.pdf}{Ce
+  lien} renvoie vers un exemple de SAP - voir \url{https://bozenne.github.io/Trials/} pour plus d'exemples.
+\item \textbf{Comité de surveillance et de suivi (DSMB)}: intervention en tant que
+statisticien indépendant pour l'examen des données intermédiaires.
 \end{itemize}
 
-See \url{https://bozenne.github.io/Trials/} for examples of trials.
-
-\resheading{Oral communications}
-Oral presentation at international conferences: 
+\resheading{Communications orales}
+Présentations orales lors de conférences internationales : \hfill (en anglais)
 
 \medskip
 
 \begin{tabular}{l@{ }l@{ }l}
 2014 &:& Lesion Segmentation using a Spatially Regularized Mixture Model \\
-&& \href{http://conferences.nib.si/AS2014/default.htm}{Applied Statistics}, Ribno, Slovenia \hfill (\href{https://bozenne.github.io/doc/Talks/2014-Applied_statistics-Lesion_Segmentation.pdf}{slides}) \\ [3mm]
+&& \href{http://conferences.nib.si/AS2014/default.htm}{Applied Statistics}, Ribno, Slovénie \hfill (\href{https://bozenne.github.io/doc/Talks/2014-Applied_statistics-Lesion_Segmentation.pdf}{slides}) \\ [3mm]
 2015 &:& MRIaggr : un package pour la gestion et le traitement de données multivariées d'imagerie\\
 && \href{https://r2015-grenoble.sciencesconf.org/66037}{Rencontres R, Grenoble, France}  \hfill   (\href{https://bozenne.github.io/doc/Talks/2015-R-MRIaggr.pdf}{slides})  \\ [3mm]
 2016 &:& Penalized latent variable models  \\
-&& \href{http://cmstatistics.org/RegistrationsV2/COMPSTAT2016/viewSubmission.php?in=440&token=29584n1s18p97n65o7p1r5n36sopq0n4}{Computational statistics}, Oviedo, Spain \hfill (\href{https://bozenne.github.io/doc/Talks/2016-Compstat-pLVM.pdf}{slides}) \\ [3mm]
+&& \href{http://cmstatistics.org/RegistrationsV2/COMPSTAT2016/viewSubmission.php?in=440&token=29584n1s18p97n65o7p1r5n36sopq0n4}{Computational statistics}, Oviedo, Espagne \hfill (\href{https://bozenne.github.io/doc/Talks/2016-Compstat-pLVM.pdf}{slides}) \\ [3mm]
 2017 &:& Assessing treatment effects on registry data in presence of competing risks \\ 
-&& ISCB, Vigo, Spain \hfill (\href{https://bozenne.github.io/doc/Talks/2017-ISCB-ate.pdf}{slides}) \\ [3mm]
+&& ISCB, Vigo, Espagne \hfill (\href{https://bozenne.github.io/doc/Talks/2017-ISCB-ate.pdf}{slides}) \\ [3mm]
 2019 &:& Generalized pairwise comparisons for right-censored time to event outcomes \\
-&& \href{https://publicifsv.sund.ku.dk/~safjr2019/}{Survival analysis for junior researcher}, Copenhagen, Denmark \hfill (\href{https://bozenne.github.io/doc/Talks/2019-prezSAfJR-GPC.pdf}{slides}) \\ [3mm]
+&& \href{https://publicifsv.sund.ku.dk/~safjr2019/}{Survival analysis for junior researcher}, Copenhague, Danemark \hfill (\href{https://bozenne.github.io/doc/Talks/2019-prezSAfJR-GPC.pdf}{slides}) \\ [3mm]
 2019 &:& Multiple testing in latent variable models \\
-&& \href{https://kuleuvencongres.be/iscb40/}{ISCB}, Leuven, Belgium \hfill (\href{https://bozenne.github.io/doc/Talks/2019-ISCB-multcomp_LVM.pdf}{slides}) \\ [3mm]
+&& \href{https://kuleuvencongres.be/iscb40/}{ISCB}, Leuven, Belgique \hfill (\href{https://bozenne.github.io/doc/Talks/2019-ISCB-multcomp_LVM.pdf}{slides}) \\ [3mm]
 2024 &:& Ordering the sample space in group sequential trials with delayed outcome  \\
-&& \href{https://admtp.github.io/ADMTP2024/}{ADMTP Workshop}, Ibiza, Spain \hfill (\href{https://bozenne.github.io/doc/Talks/2024-ADMTP-GSD-pval.pdf}{slides}) \\
+&& \href{https://admtp.github.io/ADMTP2024/}{ADMTP Workshop}, Ibiza, Espagne \hfill (\href{https://bozenne.github.io/doc/Talks/2024-ADMTP-GSD-pval.pdf}{slides}) \\
 \end{tabular}
 
 \clearpage
 
-Invited speaker at an international conference or at a university seminar: 
+Conférencier invité lors d'une conférence internationale \hfill (en anglais) \newline ou d'un séminaire universitaire : 
 
 \medskip
 
 \begin{tabular}{l@{ }l@{ }l}
 2019 &:& Region-Based and Voxel-Wise Analysis of Medical Images Using Latent Variables \\
-&& \href{https://events.razzby.com/nbbc19/}{7th NBBC}, Vilnius, Lithuania \\ [3mm]
+&& \href{https://events.razzby.com/nbbc19/}{7th NBBC}, Vilnius, Lituanie \\ [3mm]
 2020 &:& Robust estimation of the average treatment effects in presence of right-censoring \\
 && and competing risks \\ 
-&& \href{http://www.cmstatistics.org/conferences.php}{CMStatistics}, London, England \hfill (\href{https://bozenne.github.io/doc/Talks/2020-CMStatistics-ateRobust.pdf}{slides}) \\ [3mm]
+&& \href{http://www.cmstatistics.org/conferences.php}{CMStatistics}, Londres, Angleterre \hfill (\href{https://bozenne.github.io/doc/Talks/2020-CMStatistics-ateRobust.pdf}{slides}) \\ [3mm]
 2022 &:&  	Benefit-risk assessment via generalized pairwise comparisons  \\
-&& \href{http://www.cmstatistics.org/CMStatistics2022/programme.php}{CMStatistics}, London, England  \hfill (\href{https://bozenne.github.io/doc/Talks/2022-CMStatistics-GPC.pdf}{slides})  \\ [3mm]
+&& \href{http://www.cmstatistics.org/CMStatistics2022/programme.php}{CMStatistics}, Londres, Angleterre  \hfill (\href{https://bozenne.github.io/doc/Talks/2022-CMStatistics-GPC.pdf}{slides})  \\ [3mm]
 2026 &:& Using Generalized Pairwise Comparisons to compare the benefit-risk profile of two therapies  \\ 
-&& University of Munster \hfill (\href{https://bozenne.github.io/doc/Talks/2026-Munster-GPCbenefitRisk.pdf}{slides}) \\ [3mm]
+&& Université de Münster, Allemagne \hfill (\href{https://bozenne.github.io/doc/Talks/2026-Munster-GPCbenefitRisk.pdf}{slides}) \\ [3mm]
 \end{tabular}
 
 \bigskip
 
-Chairman at international conferences:
+Responsable de session lors de conférences internationales (chairman) : \hfill (en anglais)
 
 \medskip
 
 \begin{tabular}{l@{ }l@{ }l}
 2019 &:& Mathematical Statistics \\
-&& \href{https://publicifsv.sund.ku.dk/~safjr2019/}{Survival analysis for junior researcher}, Copenhagen, Denmark
+&& \href{https://publicifsv.sund.ku.dk/~safjr2019/}{Survival analysis for junior researcher}, Copenhague, Danemark
 \end{tabular}
 
 \bigskip
 
-Organisation of a workshop:
+Organisation d'ateliers de travail :  \hfill (en anglais)
+
+\medskip
+
 \begin{tabular}{l@{ }l@{ }l}
 2021 &:& Analysis of repeated measurements with mixed models using the R package LMMstar (1h+3h) \\
-&& Methods Week, Karolinska institute, Stockholm, Sweden  \hfill (\href{https://bozenne.github.io/doc/Talks/2021-KI-LMMstar.pdf}{slides}) \\
+&& Methods Week, Karolinska institute, Stockholm, Suède  \hfill (\href{https://bozenne.github.io/doc/Talks/2021-KI-LMMstar.pdf}{slides}) \\
 2025 &:& Generalized pairwise comparisons: A practical guide to the design \\
      && and analysis of patient-centric trials (4h) \\
-     && DAG Stat, Berlin, Germany. \hfill (\href{https://bozenne.github.io/doc/Talks/2025-DAGstat-GPCtuto.pdf}{slides})
+     && DAG Stat, Berlin, Allemagne. \hfill (\href{https://bozenne.github.io/doc/Talks/2025-DAGstat-GPCtuto.pdf}{slides})
 \end{tabular}
 
 \bibliographystyle{plainnat}
