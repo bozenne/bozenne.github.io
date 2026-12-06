@@ -1,10 +1,10 @@
 #+TITLE: Scientific production 
 #+Author: Brice Ozenne
 
-To facilitate the reading, I've dived my production into:
-- book chapter
-- methodological publications
-- clinical applications in psychedelic research \newline
+To facilitate the reading, I've divided my production into:
+- Book chapter
+- Methodological publications
+- Clinical applications in psychedelic research \newline
   @@latex:\hphantom{clinical applications in}@@ depression and
   serotonergic antidepressant treatment \newline
   @@latex:\hphantom{clinical applications in}@@ Sex hormones,
@@ -16,7 +16,7 @@ To facilitate the reading, I've dived my production into:
   @@latex:\hphantom{clinical applications in}@@ Basic neuroscience \newline
   @@latex:\hphantom{clinical applications in}@@ Biomarker & Measurement Methodology \newline
   @@latex:\hphantom{clinical applications in}@@ Ophthalmology:
-- software development
+- Software development
 
 \bigskip
 \bigskip
@@ -68,7 +68,7 @@ To facilitate the reading, I've dived my production into:
 #+LaTeX: \resheading{Publications (clinical applications)}
 
 *** Psychedelic research
-- experimental data (human and animal)
+- Experimental data (human and animal)
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
     \item \bibentry{Holze2026lsd}
@@ -90,7 +90,7 @@ To facilitate the reading, I've dived my production into:
 #+END_EXPORT
 
 *** Depression and serotonergic antidepressant treatment
-- one single arm clincal trial citep:dam2025effect otherwise mainly observational data
+- One single arm clinical trial citep:dam2025effect otherwise mainly observational data
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
     \item \bibentry{Miskowiak2026amygdala}
@@ -107,7 +107,7 @@ To facilitate the reading, I've dived my production into:
 #+END_EXPORT
 
 *** Sex hormones, contraception, and mental health
-- real world data and clinical trial data
+- Real-world data and clinical trial data
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
     \item \bibentry{larsen2026effect}
@@ -125,8 +125,8 @@ To facilitate the reading, I've dived my production into:
 
 \clearpage
 
-*** Cardio-vascular disease
-- real world data (danish registry data)
+*** Cardiovascular disease
+- Real world data (danish registry data)
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
     \item \bibentry{toft2024individualised}
@@ -138,7 +138,7 @@ To facilitate the reading, I've dived my production into:
 #+END_EXPORT
 
 *** Oncology:
-- clincal trial data
+- Clincal trial data
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
      \item \bibentry{peron2016net}
@@ -147,7 +147,7 @@ To facilitate the reading, I've dived my production into:
 #+END_EXPORT
 
 *** Metabolic Medicine and Nutrition
-- experimental data (clinical trial or animal experiment)
+- Experimental data (clinical trial or animal experiment)
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
     \item \bibentry{Bredum2026semaglutide}
@@ -156,7 +156,7 @@ To facilitate the reading, I've dived my production into:
 #+END_EXPORT
 
 *** Other neurological disorders (alzheimer, epilepsy, stroke, concussion)
-- observational data (from the clinic)
+- Observational data (from the clinic)
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
     \item \bibentry{FinkJensen2026preoperative}
@@ -172,7 +172,7 @@ To facilitate the reading, I've dived my production into:
 
     
 *** Basic neuroscience
-- observational data, historical cohorts (CIMBI database, UK biobank, \ldots)
+- Observational data, historical cohorts (CIMBI database, UK biobank, \ldots)
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
     \item \bibentry{stenbaek2026association}
@@ -204,7 +204,7 @@ To facilitate the reading, I've dived my production into:
 
 
 *** Ophthalmology:
-- clincal trial data
+- Clincal trial data
 #+BEGIN_EXPORT latex
 \begin{enumerate}[resume]
     \item \bibentry{hvid2023myopia}
@@ -228,10 +228,11 @@ Packages for the [[https://www.r-project.org/][R]] software:
   citep:ozenne2020small and citep:ozenne2022controlling. Available on
   [[https://cran.r-project.org/web/packages/lavaSearch2/index.html][CRAN]] and on [[https://github.com/bozenne/lavaSearch2][Github]]. .
 
-- *LMMstar* (author and maintainer) : linear mixed model via
-  covariance structure (marginal formulation). Inference in small
-  sample, test linear and non-linear combinations of parameters,
-  multiple comparisons adjustment. Available on [[https://cran.r-project.org/web/packages/LMMstar/index.html][CRAN]] and on [[https://github.com/bozenne/LMMstar][Github]].
+- *LMMstar* (author and maintainer): Linear mixed models via
+  covariance structure (marginal formulation). Supports small-sample
+  inference, testing of linear and non-linear combinations of
+  parameters, and multiple comparisons adjustment. Available on [[https://cran.r-project.org/web/packages/LMMstar/index.html][CRAN]]
+  and on [[https://github.com/bozenne/LMMstar][Github]].
 
 - *riskRegression* (contributor): computation of absolute risks and
   average treatment effects. Methodology described in
@@ -239,14 +240,14 @@ Packages for the [[https://www.r-project.org/][R]] software:
   citep:ozenne2020estimation. Available on [[https://cran.r-project.org/web/packages/riskRegression/index.html][CRAN]] and on [[https://github.com/tagteam/riskRegression][Github]].
 
 - *DelayedGSD* (author and maintainer): design and analysis for group
-  sequential trial with repeated measurements of a continous
+  sequential trial with repeated measurements of a continuous
   outcome. Methodology described in citep:baayen2025design. Available
   on [[https://github.com/bozenne/DelayedGSD][Github]].
 
 Package for [[https://www.gnu.org/software/emacs/][emacs]]:
 - *emacs-config* (author and maintainer) : Configuration files for
-  emacs to ease the interaction with
-  R/C++/orgmode/latex/git. Available on [[https://github.com/bozenne/emacs-config][Github]].
+  Emacs to ease interaction with R, C++, Org-mode, LaTeX, and
+  Git. Available on [[https://github.com/bozenne/emacs-config][Github]].
 
 * Reference :ignore:
 
